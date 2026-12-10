@@ -19,32 +19,53 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
 
         tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.INCORRECT_FOR_GOLD_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.BLOCKS_LAVA_FIRE_SPREAD)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.ICE_MELTS_WHEN_DESTROYED_ABOVE)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.BLOCKS_MOTION_IN_HEIGHTMAP_NO_LEAVES)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.BLOCKS_DOLPHIN_JUMP)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
@@ -54,20 +75,32 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.BLOCKS_MOTION)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.ENTITIES_CAN_TELEPORT_TO)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
         tag(BlockTags.BLOCKS_FLUID_FLOW)
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
 
 
@@ -76,13 +109,19 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
 
 
         tag(BlockTags.DOORS)
-                .add((ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR)))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
         ;
         tag(BlockTags.MOB_INTERACTABLE_DOORS)
-                .add((ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR)))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
         ;
         tag(BlockTags.TRAPDOORS)
-                .add((ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR)))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+        tag(BlockTags.STAIRS)
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_STAIRS))
+        ;
+        tag(BlockTags.SLABS)
+                .add(ModBlocks.getRK(ModBlocks.CUT_IRON_SLAB))
         ;
     }
 }

@@ -59,7 +59,7 @@ public class ModBlocks {
         SofaiSMetalworks.LOGGER.info("Registering Blocks for " + SofaiSMetalworks.MOD_ID);
         //tabs and placement
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(output -> {
-            output.insertAfter(Items.IRON_BLOCK, CUT_IRON, CUT_IRON_STAIRS, CUT_IRON_SLAB, IRON_GRATE, IRON_GRATE_DOOR, IRON_GRATE_TRAPDOOR);
+            output.insertAfter(Items.IRON_BLOCK, IRON_GRATE, IRON_GRATE_DOOR, IRON_GRATE_TRAPDOOR, CUT_IRON, CUT_IRON_STAIRS, CUT_IRON_SLAB);
         });
     }
 

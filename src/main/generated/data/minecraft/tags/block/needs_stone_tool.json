@@ -1,6 +1,9 @@
 {
   "values": [
     "sofai_mw:iron_grate",
-    "sofai_mw:iron_grate_trapdoor"
+    "sofai_mw:iron_grate_trapdoor",
+    "sofai_mw:cut_iron",
+    "sofai_mw:cut_iron_stairs",
+    "sofai_mw:cut_iron_slab"
   ]
 }

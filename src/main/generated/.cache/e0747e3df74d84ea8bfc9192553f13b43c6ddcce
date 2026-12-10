@@ -1,4 +1,7 @@
 // 26.4	-999999999-01-01T00:00:00	Sofai's Metalworks/Block Loot Tables
+2059fc5ae3f5f635f7a0f828ed9c7bf9429788f5 data/sofai_mw/loot_table/blocks/cut_iron.json
+6f795f0850a5d5ee4043b22e26666385f22ffc70 data/sofai_mw/loot_table/blocks/cut_iron_slab.json
+9bd88e7cf07312feed43d64d962dbb051b89636a data/sofai_mw/loot_table/blocks/cut_iron_stairs.json
 cb31a2771d0e0b88f67c1b63c52094157fdc2f65 data/sofai_mw/loot_table/blocks/iron_grate.json
 8b39e28f001b2d435ab87c82808dbefd85bcffb0 data/sofai_mw/loot_table/blocks/iron_grate_door.json
 3beecfb2cfc25d1f6384d1fbd9c46e1f301417d3 data/sofai_mw/loot_table/blocks/iron_grate_trapdoor.json

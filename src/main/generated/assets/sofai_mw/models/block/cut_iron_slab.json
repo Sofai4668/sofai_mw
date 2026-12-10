@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "sofai_mw:block/cut_iron",
+    "side": "sofai_mw:block/cut_iron",
+    "top": "sofai_mw:block/cut_iron"
+  }
+}
