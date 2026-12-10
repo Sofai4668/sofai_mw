@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "sofai_mw:iron_grate",
+    "sofai_mw:iron_grate_door",
+    "sofai_mw:iron_grate_trapdoor"
+  ]
+}

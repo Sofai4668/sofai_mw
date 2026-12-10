@@ -1,0 +1,4 @@
+// 26.4	-999999999-01-01T00:00:00	Sofai's Metalworks/Block Loot Tables
+cb31a2771d0e0b88f67c1b63c52094157fdc2f65 data/sofai_mw/loot_table/blocks/iron_grate.json
+8b39e28f001b2d435ab87c82808dbefd85bcffb0 data/sofai_mw/loot_table/blocks/iron_grate_door.json
+3beecfb2cfc25d1f6384d1fbd9c46e1f301417d3 data/sofai_mw/loot_table/blocks/iron_grate_trapdoor.json

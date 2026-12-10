@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "textures": {
+    "bottom": "sofai_mw:block/iron_grate_door_bottom",
+    "top": "sofai_mw:block/iron_grate_door_top"
+  }
+}
