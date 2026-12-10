@@ -14,11 +14,12 @@ public record ModBlockSetType(boolean canOpenByHand, boolean canOpenByWindCharge
                               SoundEvent buttonClickOn) {
 
     public static final ModBlockSetType METAL_GRATE;
+    public static final ModBlockSetType NETHERITE;
     private static final java.util.Map<String, BlockSetType> REGISTERED = new java.util.HashMap<>();
 
     static {
         METAL_GRATE = new ModBlockSetType(true, false, false, BlockSetType.PressurePlateSensitivity.EVERYTHING, BlockSoundSets.COPPER, SoundEvents.COPPER_DOOR_CLOSE, SoundEvents.COPPER_DOOR_OPEN, SoundEvents.COPPER_TRAPDOOR_CLOSE, SoundEvents.COPPER_TRAPDOOR_OPEN, SoundEvents.METAL_PRESSURE_PLATE_CLICK_OFF, SoundEvents.METAL_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON);
-
+        NETHERITE = new ModBlockSetType(false, false, false, BlockSetType.PressurePlateSensitivity.MOBS, BlockSoundSets.NETHERITE_BLOCK, SoundEvents.IRON_DOOR_CLOSE, SoundEvents.IRON_DOOR_OPEN, SoundEvents.IRON_TRAPDOOR_CLOSE, SoundEvents.IRON_TRAPDOOR_OPEN, SoundEvents.METAL_PRESSURE_PLATE_CLICK_OFF, SoundEvents.METAL_PRESSURE_PLATE_CLICK_ON, SoundEvents.STONE_BUTTON_CLICK_OFF, SoundEvents.STONE_BUTTON_CLICK_ON);
 
     }
     public BlockSetType toBlockSetType() {
