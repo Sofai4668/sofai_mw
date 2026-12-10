@@ -1,6 +1,7 @@
 package net._sofai.mw.datagen;
 
 import net._sofai.mw.block.ModBlocks;
+import net._sofai.mw.item.ModItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.advancements.Advancement;
@@ -24,21 +25,21 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         return new RecipeProvider(recipes, advancements) {
             @Override
             public void buildRecipes() {
+                //crafting table
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.IRON_GRATE, 4)
+                        .pattern(" R ")
+                        .pattern("R R")
+                        .pattern(" R ")
+                        .define('R', Blocks.IRON_BLOCK)
+                        .unlockedBy(getHasName(Blocks.IRON_BLOCK), has(Blocks.IRON_BLOCK))
+                        .group("iron")
+                        .save(output);
 
                 //stone cutter
                 SingleItemRecipeBuilder.stonecutting(Ingredient.of(Blocks.IRON_BLOCK), RecipeCategory.BUILDING_BLOCKS, ModBlocks.IRON_GRATE,4)
                         .unlockedBy(getHasName(Blocks.IRON_BLOCK), has(Blocks.IRON_BLOCK))
                         .group("iron")
                         .save(output, "iron_gate_from_stonecutting");
-                SingleItemRecipeBuilder.stonecutting(Ingredient.of(Blocks.IRON_BLOCK), RecipeCategory.BUILDING_BLOCKS, ModBlocks.IRON_GATE_TRAPDOOR,8)
-                        .unlockedBy(getHasName(Blocks.IRON_BLOCK), has(Blocks.IRON_BLOCK))
-                        .group("iron")
-                        .save(output, "iron_gate_trapdoor_from_raw_stonecutting");
-                SingleItemRecipeBuilder.stonecutting(Ingredient.of(ModBlocks.IRON_GRATE), RecipeCategory.BUILDING_BLOCKS, ModBlocks.IRON_GATE_TRAPDOOR,2)
-                        .unlockedBy(getHasName(Blocks.IRON_BLOCK), has(Blocks.IRON_BLOCK))
-                        .group("iron")
-                        .save(output, "iron_gate_trapdoor_from_stonecutting");
-
                 }
             };
         }

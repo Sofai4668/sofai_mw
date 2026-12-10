@@ -17,8 +17,8 @@ public class ModBlockLootTableProvider extends FabricBlockLootSubProvider {
     public void generate() {
 
         dropSelf(ModBlocks.IRON_GRATE);
-        dropSelf(ModBlocks.IRON_GATE_TRAPDOOR);
-        add(ModBlocks.IRON_GATE_DOOR, this::createDoorTable);
+        dropSelf(ModBlocks.IRON_GRATE_TRAPDOOR);
+        add(ModBlocks.IRON_GRATE_DOOR, this::createDoorTable);
 
     }
 }

@@ -24,10 +24,10 @@ public class ModBlocks {
     public static final Block IRON_GRATE = registerBlock("iron_grate",
             properties -> new WaterloggedTransparentBlock(properties
                     .strength(3.0F, 6.0F).sound(BlockSoundSets.COPPER_GRATE).mapColor(MapColor.STONE).noOcclusion().requiresCorrectToolForDrops().isValidSpawn(Blocks::never).isRedstoneConductor(Blocks::never).isSuffocating(Blocks::never)));
-    public static final Block IRON_GATE_DOOR = registerBlock("iron_grate_door",
-            properties -> new DoorBlock(BlockSetType.COPPER,properties.sound(BlockSoundSets.COPPER_GRATE).mapColor(MapColor.STONE).requiresCorrectToolForDrops().strength(5.0F).noOcclusion().isValidSpawn(Blocks::never)));
-    public static final Block IRON_GATE_TRAPDOOR = registerBlock("iron_grate_trapdoor",
-            properties -> new TrapDoorBlock(BlockSetType.COPPER,properties.sound(BlockSoundSets.COPPER_GRATE).mapColor(MapColor.STONE).requiresCorrectToolForDrops().strength(5.0F).noOcclusion().isValidSpawn(Blocks::never)));
+    public static final Block IRON_GRATE_DOOR = registerBlock("iron_grate_door",
+            properties -> new DoorBlock(ModBlockSetType.METAL_GRATE.toBlockSetType(),properties.sound(BlockSoundSets.COPPER_GRATE).mapColor(MapColor.STONE).requiresCorrectToolForDrops().strength(5.0F).noOcclusion().isValidSpawn(Blocks::never)));
+    public static final Block IRON_GRATE_TRAPDOOR = registerBlock("iron_grate_trapdoor",
+            properties -> new TrapDoorBlock(ModBlockSetType.METAL_GRATE.toBlockSetType(),properties.sound(BlockSoundSets.COPPER_GRATE).mapColor(MapColor.STONE).requiresCorrectToolForDrops().strength(5.0F).noOcclusion().isValidSpawn(Blocks::never)));
 
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(SofaiSMetalworks.MOD_ID, name))));
@@ -50,7 +50,12 @@ public class ModBlocks {
         SofaiSMetalworks.LOGGER.info("Registering Blocks for " + SofaiSMetalworks.MOD_ID);
         //tabs and placement
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(output -> {
-            output.insertAfter(Items.IRON_BLOCK, IRON_GRATE, IRON_GATE_DOOR, IRON_GATE_TRAPDOOR);
+            output.insertAfter(Items.IRON_BLOCK, IRON_GRATE, IRON_GRATE_DOOR, IRON_GRATE_TRAPDOOR);
         });
     }
+
+    public static ResourceKey<Block> getRK(Block block) {
+        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
+    }
+
 }

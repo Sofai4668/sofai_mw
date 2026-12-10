@@ -19,8 +19,8 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
         blockModelGenerators.createTrivialCube(ModBlocks.IRON_GRATE);
-        blockModelGenerators.createTrapdoor(ModBlocks.IRON_GATE_TRAPDOOR);
-        blockModelGenerators.createDoor(ModBlocks.IRON_GATE_DOOR);
+        blockModelGenerators.createTrapdoor(ModBlocks.IRON_GRATE_TRAPDOOR);
+        blockModelGenerators.createDoor(ModBlocks.IRON_GRATE_DOOR);
     }
 
     @Override
