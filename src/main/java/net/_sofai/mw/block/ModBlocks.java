@@ -21,6 +21,10 @@ import java.util.function.Function;
 
 public class ModBlocks {
     //other
+
+    public static final Block CUT_IRON = registerBlock("cut_iron",
+            properties -> new Block())
+
     public static final Block IRON_GRATE = registerBlock("iron_grate",
             properties -> new WaterloggedTransparentBlock(properties
                     .strength(3.0F, 6.0F).sound(BlockSoundSets.COPPER_GRATE).mapColor(MapColor.STONE).noOcclusion().requiresCorrectToolForDrops().isValidSpawn(Blocks::never).isRedstoneConductor(Blocks::never).isSuffocating(Blocks::never)));

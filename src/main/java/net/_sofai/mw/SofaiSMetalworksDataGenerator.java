@@ -1,6 +1,7 @@
 package net._sofai.mw;
 
 import net._sofai.mw.datagen.ModBlockLootTableProvider;
+import net._sofai.mw.datagen.ModBlockTagsProvider;
 import net._sofai.mw.datagen.ModModelProvider;
 import net._sofai.mw.datagen.ModRecipeProvider;
 import net._sofai.mw.worldgen.ModFeature;
@@ -18,6 +19,7 @@ public class SofaiSMetalworksDataGenerator implements DataGeneratorEntrypoint {
 		pack.addProvider(ModModelProvider::new);
 		pack.addProvider(ModBlockLootTableProvider::new);
 		pack.addProvider(ModRecipeProvider::new);
+		pack.addProvider(ModBlockTagsProvider::new);
 	}
 
 	@Override

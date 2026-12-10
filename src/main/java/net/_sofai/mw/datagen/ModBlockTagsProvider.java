@@ -20,6 +20,61 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
                 .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
         ;
+
+        tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+        tag(BlockTags.INCORRECT_FOR_GOLD_TOOL)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+        tag(BlockTags.NEEDS_STONE_TOOL)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+        tag(BlockTags.BLOCKS_LAVA_FIRE_SPREAD)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+        tag(BlockTags.ICE_MELTS_WHEN_DESTROYED_ABOVE)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+        ;
+        tag(BlockTags.BLOCKS_MOTION_IN_HEIGHTMAP_NO_LEAVES)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+        ;
+        tag(BlockTags.BLOCKS_DOLPHIN_JUMP)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+        tag(BlockTags.CAUSES_SUFFOCATION)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+        tag(BlockTags.BLOCKS_MOTION)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+        ;
+        tag(BlockTags.ENTITIES_CAN_TELEPORT_TO)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+        tag(BlockTags.BLOCKS_FLUID_FLOW)
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR))
+                .add(ModBlocks.getRK(ModBlocks.IRON_GRATE_TRAPDOOR))
+        ;
+
+
+
+
+
+
         tag(BlockTags.DOORS)
                 .add((ModBlocks.getRK(ModBlocks.IRON_GRATE_DOOR)))
         ;
